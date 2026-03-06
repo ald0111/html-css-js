@@ -1,0 +1,21 @@
+header,section,footer {
+    margin: 20px 0;
+    padding: 20px;
+    background-color: rgb(129, 228, 138);
+}
+
+.col-1-3 {
+    margin-left: 0;
+    margin-right: 0;
+    display: inline-block;
+    width: 33.3%;
+}
+.hero {
+    background-color: aliceblue;
+
+}
+@media screen and (max-width: 720px) {
+    .col-1-3 {
+        width: 100%;
+    }    
+}

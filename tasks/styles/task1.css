@@ -1,0 +1,16 @@
+/* 1. Create a div with:
+Content width: 300px
+Content height: 150px
+Padding: 20px
+Border: 5px solid black
+Margin: 30px
+Background color: lightblue */
+
+div {
+    width: 300px;
+    height: 150px;
+    padding:  20px;
+    border: 5px solid black;
+    margin: 30px;
+    background-color: lightblue;
+}

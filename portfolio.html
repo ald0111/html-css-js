@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="assests/stylesheets/reset.css" />
+    <link rel="stylesheet" href="src/css/portfolio.css" />
+  </head>
+  <body>
+    <header>
+      <h3>Personal Portfolio</h3>
+      <nav>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div id="top"></div>
+    <section id="home" class="stick">
+      <div class="abs-center">
+        <div class="profile">
+          <h1 class="name">Aldrin Graceson</h1>
+          <p class="designation">Web Developer</p>
+        </div>
+        <div class="profile-image">
+          <img src="assests/images/IMG_6833.jpg" alt="" />
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <p class="aboutme">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem
+        accusamus repudiandae natus eos ex odio fugit eum molestiae ab officia
+        voluptate, repellendus inventore animi aliquam odit iusto, provident
+        placeat doloribus. Lorem ipsum dolor sit amet, consectetur adipisicing
+        elit. Odit, aut eveniet esse iure nihil, voluptas autem architecto ipsa
+        nobis maxime reprehenderit! Exercitationem, optio pariatur magnam minus
+        nesciunt eius deleniti cupiditate? Fuga laudantium possimus assumenda.
+        Iste quaerat recusandae dolorum error officiis, consequatur fugiat
+        molestiae minus, non ut expedita blanditiis mollitia quod animi placeat
+        ipsum ratione. Accusamus ipsam obcaecati nesciunt facilis vitae. Quaerat
+        natus eligendi eaque soluta odit quasi sequi nesciunt, aliquid eius
+        veniam eum commodi laboriosam quis. Inventore enim iste commodi vitae
+        repellat fuga. Nobis totam accusamus officia? Totam, fugit dolores!
+        Nulla sapiente sunt itaque! Dolor asperiores necessitatibus, quas
+        temporibus numquam dolores nemo tenetur minus rerum neque odit ipsa
+        cumque possimus, quam vero? Cumque non quia voluptas enim veniam
+        consequatur architecto. Reiciendis accusantium atque, ipsa laudantium
+        porro minus quo totam qui non labore dolorem sapiente dicta eos, numquam
+        doloremque modi incidunt. Tempore minima perferendis distinctio
+        repellendus obcaecati enim eos laudantium quia? Aperiam natus
+        accusantium aliquam ipsa odio fugiat nostrum delectus mollitia. Deleniti
+        optio, neque doloremque repellendus possimus enim, culpa est a at natus
+        quaerat magni iusto in et vero nobis tempora.
+      </p>
+    </section>
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="collection">
+        <div class="card">
+          <h3>HTML CSS</h3>
+          This course covers the fundamentals of HTML and CSS for building
+          structured and styled web pages. It introduces semantic HTML elements,
+          links, images, lists, forms, and tables, along with core CSS concepts
+          such as selectors, the box model, positioning, colors, typography, and
+          basic layouts. It emphasizes clean structure, reusable styles, and
+          best practices for creating responsive, accessible, and maintainable
+          websites.
+        </div>
+        <div class="card">
+          <h3>Browser Internals</h3>
+          This module covers browser internals and how the web works behind the
+          scenes. It explains how browsers parse HTML and CSS, build the DOM and
+          CSSOM, construct the render tree, and perform layout and painting. It
+          also introduces JavaScript execution, reflows and repaints, networking
+          basics, and performance considerations for building faster, more
+          efficient web applications.
+        </div>
+        <div class="card">
+          <h3>Advanced HTML CSS</h3>
+          This course covers advanced HTML and CSS concepts, including detailed positioning,
+          floats, and modern layout techniques. It explores complex selectors,
+          responsive design with media queries, and building flexible,
+          mobile-friendly interfaces. The course also introduces transforms,
+          transitions, animations, forms, tables, and best practices for writing
+          clean, semantic, maintainable, and scalable front-end code.
+        </div>
+        <div class="card">
+          <h3>Flexbox</h3>
+          This module covers Flexbox, a modern CSS layout system for building
+          flexible and responsive interfaces. It explains the flex container and
+          flex items model, alignment and distribution of space, axis control,
+          wrapping, ordering, and sizing. The course also explores practical
+          layout patterns and best practices for creating adaptable, efficient,
+          and clean one-dimensional layouts.
+        </div>
+      </div>
+    </section>
+      <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <form action="">
+          <label>
+            <span>Your Full Name</span>
+            <input
+              type="text"
+              placeholder="Ex: John Doe"
+              name="name"
+              id="name"
+              required
+            />
+          </label>
+          <label>
+            <span>Enter Your Email</span>
+            <input
+              type="email"
+              placeholder="test@gmail.com"
+              name="email"
+              id="email"
+            />
+          </label>
+          <datalist id="marker">
+              <option value="0">0</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5</option>
+              <option value="6">6</option>
+              <option value="7">7</option>
+              <option value="8">8</option>
+              <option value="9">9</option>
+              <option value="10">10</option>
+          </datalist>
+          <label>
+            <span>Rate my profile here</span>
+            <input
+              type="range"
+              min="0"
+              max="10"
+              step="1"
+              value="5"
+              name="rating"
+              id="rating"
+              list="marker"
+            />
+          </label>
+          <label
+            >Comments:
+            <textarea
+              name="comments"
+              id="comments"
+              placeholder="Please add your comments here...."
+              required
+            ></textarea>
+          </label>
+          <input type="submit" value="Send a Message" />
+        </form>
+      </section>
+      <footer>
+        <nav>
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <p>&copy; Aldrin Graceson</p>
+      </footer>
+  </body>
+</html>

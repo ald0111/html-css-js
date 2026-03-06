@@ -1,0 +1,112 @@
+*::after, *::before, * {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Helvetica Neue", Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+h1 {
+    margin-top: 0;
+    font-size: 32px;
+}
+#invoice {
+    margin: 60px;
+}
+
+/* 
+ */
+ .logodiv {
+    text-align: right;
+    height: 100%;
+ }
+.logo {
+    height: 40px;
+}
+.container {
+    width: 100%;
+}
+.col-1-2 {
+    display: inline-block;
+    width: 50%;
+}
+.inputline {
+    margin-top: 20px;
+    width: 70%;
+    border-bottom: 1px solid #000;
+}
+
+/* 
+ */
+
+.verticalbar {
+    position: relative;
+}
+.abs-right-top {
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+.abs-left-bottom {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+.abs-left-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* 
+ */
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+thead tr {
+    background-color: #eeeceb;
+}
+td,th {
+    border: 1px solid #000;
+    padding: 10px;
+    height: 15px;
+    font-weight: inherit;
+}
+.table-spacer td {
+    border: unset;
+    height: unset;
+    padding: 7px;
+}
+
+/* 
+ */
+
+.bottomsection {
+    margin-top: 40px;
+}
+.total {
+    background-color: #eeeceb;
+    width: 100%;
+    border: 1px solid #000;
+}
+.bottomsection h3, .bottomsection h2 {
+    margin: 10px 5px;
+    font-weight: normal;
+}
+.bottomsection p {
+    margin-bottom: 0;
+}
+.remarks {
+    margin-top: 30px;
+}
+p i {
+    margin-right: 5px;
+}
+.bottomsection .inputline {
+    width: 100%;
+}

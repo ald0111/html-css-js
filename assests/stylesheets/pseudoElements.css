@@ -1,0 +1,39 @@
+a::before, a::after {
+    content: "";
+    height: 0px;
+    position: absolute;
+    width: 0px;
+
+}
+a::before {
+    border-top: 20px solid green;
+    border-left: 20px solid transparent;
+    border-bottom: 20px solid green;
+    left: -20px;
+}
+a::after {
+    border-top: 20px solid transparent;
+    border-left: 20px solid green;
+    border-bottom: 20px solid transparent;
+    right: -20px;
+}
+/* a:hover::after {
+    content: " ( "attr(href) " ) ";
+} */
+a {
+    display: inline-block;
+    position: relative;
+    width: 150px;
+    height: 40px;
+    line-height: 40px;
+    background-color: green;
+    padding-left: 20px;
+    padding: 0 20px;
+    margin: 8px 20px;
+    color: #fff;
+}
+div {
+    box-sizing: border-box;
+    display: block;
+    margin: 10px;
+}

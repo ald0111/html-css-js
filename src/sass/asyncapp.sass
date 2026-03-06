@@ -1,0 +1,311 @@
+$body-grey: rgb(20, 20, 21)
+$light-grey: rgba(255, 255, 255, 0.64)
+$dark-grey: #1a1a1c
+$secondary-grey: #343436
+$chat-grey: #272728
+$action-grey: #444446
+$primary-blue: #457dfc
+$body-font-weight: 300
+
+body
+    font-family: InterVariable, sans-serif
+    background-color: $body-grey
+    color: white
+    margin: 0
+    font-weight: $body-font-weight
+    letter-spacing: 1px
+
+h1
+    font-size: 28px
+
+h1,h2,h3,h4,h5,h6,p
+    margin: 0
+    line-height: 1.5
+    margin-bottom: 0.5em
+
+p, span
+    font-size: 13px
+    color: $light-grey
+    margin-bottom: 0.5em
+
+.large-width
+    max-width: 1000px
+
+.mid-width
+    width: 640px
+
+.small-width
+    width: 360px
+
+.mt-4
+    margin-top: 4em
+.mt-2
+    margin-top: 2em
+
+.padding-5
+    padding: 5em
+
+@media screen and ( max-width: 640px )
+    .hide-sm
+        display: none
+
+.width-100
+    width: 100%
+
+.flex-col
+    display: flex
+    flex-direction: column
+
+.flex-row
+    display: flex
+    flex-direction: row
+
+.align-start
+    align-items: flex-start
+
+.flex-grow
+    flex: 1
+
+.flex-wrap
+    flex-wrap: wrap
+
+.gap-10
+    gap: 10px
+.gap-20
+    gap: 20px
+.gap-30
+    gap: 30px
+.gap-40
+    gap: 40px
+
+.justify-between
+    justify-content: space-between
+
+.justify-evenly
+    justify-content: space-evenly
+
+.align-center
+    align-items: center
+
+.align-baseline
+    align-items: baseline
+
+.margin-auto
+    margin: 0 auto
+
+.text-center
+    text-align: center
+
+header
+    padding: 1em
+
+nav
+    ul
+        display: flex
+        flex-direction: row
+        gap: 40px
+        margin: 0
+        padding: 0
+        li
+            list-style-type: none
+
+.btn
+    border-radius: 25px
+    background-color: $dark-grey
+    padding: 10px
+    text-align: center
+    margin: 0 5px
+    color: white
+    border: none
+
+.primary-btn
+    @extend .btn
+    padding: 10px 25px
+    font-size: 16px
+    background-color: $primary-blue
+
+.secondary-btn
+    @extend .btn
+    background-color: $secondary-grey
+
+.white-btn
+    @extend .primary-btn
+    background-color: #eee
+    color: black
+
+@keyframes windowshadow
+    0%
+        -webkit-box-shadow: -8px -4px 35px 5px #97C0FF
+        box-shadow: -8px -4px 35px 5px #97C0FF
+    25%
+        -webkit-box-shadow: 8px 4px 45px 5px #D6FFA9
+        box-shadow: 8px 4px 45px 5px #D6FFA9
+    50%
+        -webkit-box-shadow: 8px -4px 55px 5px #FFCFCF
+        box-shadow: 8px -4px 55px 5px #FFCFCF
+    75%
+        -webkit-box-shadow: -8px 4px 45px 5px #D3FFD1
+        box-shadow: -8px 4px 4 5px 5px #D3FFD1
+    100%
+        -webkit-box-shadow: -8px -4px 35px 5px #97C0FF
+        box-shadow: -8px -4px 35px 5px #97C0FF
+
+.window
+    border-radius: 25px
+    box-shadow: -8px -4px 35px 5px #97C0FF
+    animation: windowshadow 3s linear
+    animation-iteration-count: infinite
+    .tbar
+        background-color: $secondary-grey
+        border-top-left-radius: 25px
+        border-top-right-radius: 25px
+    .winbody
+        background-color: $chat-grey
+        border-bottom-left-radius: 25px
+        border-bottom-right-radius: 25px
+        padding: 15px
+        .line
+            height: 0
+            margin: 15px 0
+            width: 100%
+            border-bottom: 1px solid black
+
+.action-btn
+    padding: 10px
+    >div
+        height: 15px
+        width: 15px
+        background-color: $action-grey
+        border-radius: 50%
+        display: inline-block
+        margin: 0 2px
+        border: 0.5px solid #000
+
+.pfp
+    img
+        height: 40px
+        border-radius: 5px
+
+.brand-affiliation
+    padding-top: 4em
+.brands
+    height: 30px
+.grey-brands
+    filter: invert(70%) sepia(0%) saturate(0%) brightness(100%) contrast(95%)
+.inline-brands
+    filter: invert(70%) sepia(0%) saturate(0%) brightness(100%) contrast(95%)
+    height: 13px
+.feedbacks
+    align-items: flex-start
+    justify-content: space-evenly
+    @media screen and ( max-width: 840px )
+        align-items: center
+        flex-direction: column
+    .feedback
+        padding: 15px
+        border-radius: 25px
+        background-color: $chat-grey
+        max-width: 80vw
+        flex: 1
+
+.comment
+    p
+        color: white
+        font-size: 16px
+
+#feedbacks
+    max-width: 1000px
+    padding: 0
+    margin: 0 auto
+
+footer
+    padding: 1em 2em
+    margin-top: 4em
+.footdiv
+    padding: 5em
+
+.profile
+    .pfp
+        img
+            border-radius: 50%
+            height: 50px
+            width: 50px
+    margin-bottom: 1.5em
+
+.footimg
+    img
+        height: 200px
+
+
+.typing-container
+    overflow: hidden
+    white-space: nowrap
+    width: 0
+    // border-right: .15em solid orange
+    font-family: monospace
+    animation: typing 4s steps(40, end) forwards,
+
+@keyframes typing
+    from
+        width: 0
+    to
+        width: 90%
+        white-space: unset
+
+.container
+    section
+        width: 100%
+        padding: 6em 0
+        &:nth-child(even)
+            background-color: $dark-grey
+        >div
+            box-sizing: border-box
+            width: 800px
+            margin: 0 auto
+            padding: 0 5%
+            @media screen and ( max-width:  900px)
+                width: 100%
+    
+            
+.chats, .feedback
+    h4, p
+        margin: 0
+
+.window
+    overflow: hidden
+    width: 100%
+    .winbody
+        height: 540px
+
+#brands
+    @media screen and ( max-width: 720px )
+        flex-direction: column
+        
+@keyframes offsetanim
+    0%
+        transform: translate(0,-10%)
+        opacity: 0
+    100%
+        transform: translate(0,0)
+        opacity: 1
+
+%offset
+    animation: offsetanim 1s ease-out
+    animation-delay: 0.2s
+
+.offset-1
+    @extend %offset
+
+.offset-2
+    @extend %offset
+    animation-delay: 0.4s
+
+
+.offset-3
+    @extend %offset
+    animation-delay: 0.6s
+
+
+.offset-4
+    @extend %offset
+    animation-delay: 0.8s

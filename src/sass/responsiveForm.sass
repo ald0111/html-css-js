@@ -1,0 +1,114 @@
+// setting box sizing
+    
+*, *::after, *::before
+    box-sizing: border-box
+
+// variables
+
+$font-family: "Helvetica Neue", Arial, Helvetica, sans-serif
+$font-weight: 500
+$background-gradient: linear-gradient(to bottom right,#a0c2e4,#989ad8)
+$grey: #666
+$lightgrey: #aaa
+$offwhite: #fafafa
+$blue: #6164bb
+
+// body
+
+body
+    background-image: $background-gradient
+    font-family: $font-family
+    font-weight: $font-weight
+    letter-spacing: 1.5px
+    color: $grey
+
+
+// layout
+
+.container
+    width: 84%
+    @media screen and (max-width: 720px)
+        width: 100%
+    background-color: $offwhite
+    padding: 0
+    margin: 5% auto
+    border-radius: 30px
+
+.col-1-2
+    display: inline-block
+    padding: 20px
+    vertical-align: top
+    height: 100%
+    width: 50%
+    @media screen and (max-width: 720px)
+        width: 100%
+
+// form
+
+.form
+    h2
+        text-align: center
+        line-height: 1.5
+        font-size: 32px
+        font-weight: 200
+        padding: 15px 0 0 0
+
+// inputs
+
+%form-control
+    display: block
+    height: 45px
+    width: 100%
+    background-color: unset
+    border: 1px solid $lightgrey
+    border-radius: 5px
+    padding: 10px
+
+label
+    display: block
+    margin: 15px 0
+    >input, >select
+        @extend %form-control
+
+legend
+    color: $blue
+
+%ver
+    height: 20px
+    display: inline
+    width: inherit
+    vertical-align: middle
+
+.gender
+    input
+        @extend %ver
+        margin: unset
+        margin-bottom: 2px
+    label
+        @extend %ver
+
+// input collections
+
+fieldset
+    border: 1px solid #ccc
+    border-radius: 5px
+    margin-top: 10px
+    margin-bottom: 30px
+
+// submit
+
+.submit-section
+    border: unset
+    font-weight: 300
+    text-align: center
+
+.submit-section input[type="submit"] 
+    display: block
+    width: 50%
+    margin: 10px auto
+    padding: 20px
+    border: 2px solid rgb(255, 255, 255)
+    border-radius: 5px
+    background-color: rgb(34, 141, 34)
+    font-size: 20px
+    color: #fafafa

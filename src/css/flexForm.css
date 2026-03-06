@@ -1,0 +1,88 @@
+*, *::after, *::before {
+  box-sizing: border-box; }
+
+body {
+  background-image: linear-gradient(to bottom right, #a0c2e4, #989ad8);
+  font-family: "Helvetica Neue", Arial, Helvetica, sans-serif;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  color: #666; }
+
+.flex {
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: flex-start;
+  align-content: stretch; }
+
+.flex-item {
+  flex: 1;
+  flex-basis: 33.3%; }
+  @media screen and (max-width: 1024px) {
+    .flex-item {
+      flex-basis: 40%; } }
+  @media screen and (max-width: 720px) {
+    .flex-item {
+      flex-basis: 90%; } }
+
+.form {
+  border-radius: 20px;
+  background-color: #fafafa;
+  max-width: 1024px;
+  margin: auto; }
+  .form h2 {
+    text-align: center;
+    line-height: 1.5;
+    font-size: 32px;
+    font-weight: 200;
+    padding: 15px 0 0 0; }
+
+label > input, label > select {
+  display: block;
+  height: 45px;
+  width: 100%;
+  background-color: unset;
+  border: 1px solid #aaa;
+  border-radius: 5px;
+  padding: 10px; }
+
+label {
+  display: block;
+  margin: 15px 0; }
+
+legend {
+  color: #6164bb; }
+
+.gender input, .gender label {
+  height: 20px;
+  display: inline;
+  width: inherit;
+  vertical-align: middle; }
+
+.gender input {
+  margin: unset;
+  margin-bottom: 2px; }
+
+fieldset {
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-top: 10px;
+  margin-bottom: 30px; }
+
+.submit-section {
+  font-weight: 300;
+  text-align: center; }
+  .submit-section fieldset {
+    border: none; }
+
+.submit-section input[type="submit"] {
+  display: block;
+  width: 50%;
+  margin: 10px auto;
+  padding: 20px;
+  border: 2px solid white;
+  border-radius: 5px;
+  background-color: #228d22;
+  font-size: 20px;
+  color: #fafafa; }
+
+/*# sourceMappingURL=flexForm.css.map */

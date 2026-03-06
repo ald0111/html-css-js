@@ -1,0 +1,5 @@
+$greys: #1a1a1c, #202021, #272728, #343436, #444446 rgba(255, 255, 255, 0.64)
+
+@for $var from 1 through length($greys)
+    .grey-#{$var}
+        color: nth($greys, $var)

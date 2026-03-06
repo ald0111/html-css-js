@@ -1,0 +1,7 @@
+{
+"version": 3,
+"mappings": "AAGI,OAAa;EACT,KAAK,EAJL,OAAO;;AAGX,OAAa;EACT,KAAK,EAJI,OAAO;;AAGpB,OAAa;EACT,KAAK,EAJa,OAAO;;AAG7B,OAAa;EACT,KAAK,EAJsB,OAAO;;AAGtC,OAAa;EACT,KAAK,EAJ+B,iCAAiC",
+"sources": ["../sass/grey.colors.sass"],
+"names": [],
+"file": "grey.colors.css"
+}

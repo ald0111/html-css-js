@@ -1,0 +1,22 @@
+.box {
+    border: 2.5px dashed blue;
+    min-height: 50px;
+    width: 500px;
+}
+.footer {
+    position: fixed;
+    bottom: 20px;
+}
+.box-2 {
+    position: relative;
+    left: 30px;
+    top: 25px;
+}
+.box-3 {
+    position: relative;
+}
+.box-3-2 {
+    position: absolute;
+    left: 30px;
+    top: 25px;
+}

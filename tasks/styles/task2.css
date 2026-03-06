@@ -1,0 +1,32 @@
+/* 2. Outer box:
+width: 400px
+background: lightgray
+padding: 40px
+border: 10px solid black
+margin-top: 50px
+ 
+Inner box:
+width: 200px
+height: 100px
+background: tomato
+margin-top: 30px
+padding: 20px
+border: 5px solid blue */
+
+
+.outer {
+    width: 400px;
+    background-color: lightgray;
+    padding: 40px;
+    border: 10px solid black;
+    margin-top: 50px;
+}
+
+.outer > div {
+    width: 200px;
+    height: 100px;
+    background-color: tomato;
+    margin-top: 30px;
+    padding: 20px;
+    border: 5px solid blue;
+}
